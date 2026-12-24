@@ -1,0 +1,17 @@
+{
+  "name": "Dorkar24",
+  "short_name": "Dorkar24",
+  "description": "Local food, groceries and home services",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#176b50",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
